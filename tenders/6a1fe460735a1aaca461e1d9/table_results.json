@@ -1,0 +1,3832 @@
+{
+    "errors": [],
+    "tender_id": "6a1fe460735a1aaca461e1d9",
+    "session_id": "ae3dce08-0122-414b-a173-e2fff474cb9a",
+    "procurement_table": {
+      "rows": [
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": 1,
+              "source_row": 14,
+              "explanation": null,
+              "source_block_id": "doc_006_tbl_040"
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": 2,
+              "source_row": 22,
+              "explanation": null,
+              "source_block_id": "doc_006_tbl_017"
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное; Весы электронные; Весы счетные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": 3,
+              "source_row": 20,
+              "explanation": null,
+              "source_block_id": "doc_006_tbl_017"
+            },
+            {
+              "match": null,
+              "value": "EJ-303; ВСМ-100/2; CAS SWII-30; CAS SWII-05; CAS SWII-10; CAS AC-50; ВЛТЭ-3100Т",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": 4,
+              "source_row": 17,
+              "explanation": null,
+              "source_block_id": "doc_006_tbl_017"
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 1,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_001",
+            "doc_006_tbl_002",
+            "doc_006_tbl_003",
+            "doc_006_tbl_004",
+            "doc_006_tbl_005",
+            "doc_006_tbl_013",
+            "doc_006_tbl_014",
+            "doc_006_tbl_015",
+            "doc_006_tbl_016",
+            "doc_006_tbl_017",
+            "doc_006_tbl_018",
+            "doc_006_tbl_019",
+            "doc_006_tbl_020",
+            "doc_006_tbl_022",
+            "doc_006_tbl_021",
+            "doc_006_tbl_023",
+            "doc_006_tbl_024",
+            "doc_006_tbl_025",
+            "doc_006_tbl_026",
+            "doc_006_tbl_027",
+            "doc_006_tbl_028",
+            "doc_006_tbl_029",
+            "doc_006_tbl_030",
+            "doc_006_tbl_031",
+            "doc_006_tbl_032",
+            "doc_006_tbl_033",
+            "doc_006_tbl_034",
+            "doc_006_tbl_035",
+            "doc_006_tbl_038",
+            "doc_006_tbl_036",
+            "doc_006_tbl_037",
+            "doc_006_tbl_039",
+            "doc_006_tbl_040",
+            "doc_006_tbl_041"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Рефрактометр",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "RL-3",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 2,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_006",
+            "doc_006_tbl_001",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Рефрактометр",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ИРФ-454Б2М",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 3,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_007",
+            "doc_006_tbl_008",
+            "doc_006_tbl_009",
+            "doc_006_tbl_010",
+            "doc_006_tbl_011",
+            "doc_006_tbl_001",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-1",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 4,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_012",
+            "doc_006_tbl_001",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-5",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 5,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_001",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-5",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 6,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_001",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-5",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 7,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_001",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-5",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 8,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-20",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 9,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_002",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-20",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 10,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_002",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-100",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 11,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_002",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-1/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 12,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_003",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-5/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 13,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_003",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-5/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 14,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_003",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-100/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 15,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_003",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-100/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 16,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_004",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "CAS SWII-30",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 17,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_004",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "CAS SWII-05",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 18,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_004",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "CAS SWII-10",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 19,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_004",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы счетные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "CAS AC-50",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 20,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_005",
+            "doc_006_tbl_017"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВЛТЭ-3100Т",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 21,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_017",
+            "doc_006_tbl_005"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ACOM JW-1-2000",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 22,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_005",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка. Место оказания услуг: На территории Заказчика. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "OHAUS NV622RU",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 23,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_005",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ADAM HCB-1002",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 24,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_006",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ADAM HCB-1502",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 25,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_006",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ADAM HCB-1502",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 26,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_006",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-123",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 27,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_006",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-303",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 28,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_007",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-303",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 29,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_007",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 500г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 30,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_007",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 500г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 31,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_007",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 500г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 32,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_008",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 500г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 33,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_008",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 100г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 34,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_008",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 100г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 35,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_009",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Рефрактометр",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "RL-3",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 36,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_009",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Рефрактометр",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ИРФ-454Б2М",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 37,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_009",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Место оказания услуг: На территории. Получатель услуги: Заказчик. Способ оказания услуг: По заявке. Согласно Приложения №2 к Техническому заданию. С даты заключения контракта по 31.08.2026",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-1/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 38,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_009",
+            "doc_006_tbl_018"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-5/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 39,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_010",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы аптечные для сыпучих материалов",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВСМ-20/2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 40,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_010",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "CAS MWP-150",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 41,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_019",
+            "doc_006_tbl_010"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ADAM HCB-1502",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 42,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_010",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Место оказания услуг: На территории Заказчика. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-123",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 43,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_011",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка. Место оказания услуг: На территории Заказчика. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-123",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 44,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_011",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Место оказания услуг: На территории Заказчика. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-123",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 45,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_011",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Место оказания услуг: На территории Заказчика. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "AS 220.R2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 46,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_011",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 100г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 47,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_012",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Рефрактометр",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "RL-3",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 48,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_012",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы настольные закрытые",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВНЗ-2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 49,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_012",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-1",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 50,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_012",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-5",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 51,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_013",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-5",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 52,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_013",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-20",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 53,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_013",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-20",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 54,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_013",
+            "doc_006_tbl_019"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы равноплечие ручные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВР-100",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 55,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_014",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "CAS SW-05",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 56,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_014",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "AS 220.R2",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 57,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_014",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ВЛТЭ-310",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 58,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_015",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ADAM HCB-1502",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 59,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_015",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории Заказчика. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронные",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ADAM HCB-1002",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 60,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_015",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Вид метрологической услуги: Периодическая поверка. Место оказания услуг: На территории. Получатель услуги: Заказчик. Способ оказания услуг: По заявке.",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-123",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 61,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_020",
+            "doc_006_tbl_015"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Весы лабораторные электронное",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "EJ-123",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 62,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_016",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Периодическая поверка",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Набор гирь класса точности",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "М1 (10мг - 100г)",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 63,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_016",
+            "doc_006_tbl_020"
+          ]
+        },
+        {
+          "cells": [
+            {
+              "match": null,
+              "value": "Периодическая поверка средства измерений",
+              "column": "Наименование услуги",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Не указано",
+              "column": "Характеристики",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "Рефрактометр",
+              "column": "Наименование средств измерения",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            },
+            {
+              "match": null,
+              "value": "ИРФ-454Б2М",
+              "column": "Марка, модель",
+              "status": null,
+              "condition": null,
+              "confidence": null,
+              "source_col": null,
+              "source_row": null,
+              "explanation": null,
+              "source_block_id": null
+            }
+          ],
+          "item_name": "Периодическая поверка средства измерений",
+          "item_number": 64,
+          "source_doc_id": "doc_006",
+          "source_block_ids": [
+            "doc_006_tbl_016",
+            "doc_006_tbl_020"
+          ]
+        }
+      ],
+      "columns": [
+        "Номер",
+        "Название",
+        "Наименование услуги",
+        "Характеристики",
+        "Наименование средств измерения",
+        "Марка, модель"
+      ],
+      "columns_with_conditions": []
+    }
+  }

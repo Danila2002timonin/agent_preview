@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agent Tender Preview</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">Agent preview</p>
+        <h1>Результаты анализа тендеров</h1>
+        <p class="lead">
+          Статичная витрина для заключений, критериев и таблиц объектов закупки.
+        </p>
+      </div>
+      <a class="github-pages-note" href="./data.js" target="_blank" rel="noreferrer">
+        data.js
+      </a>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar" aria-label="Список тендеров">
+        <div class="sidebar-card">
+          <label class="select-label" for="tender-select">Тендер</label>
+          <select id="tender-select" class="tender-select"></select>
+        </div>
+      </aside>
+
+      <section id="content" class="content">
+        <div class="empty-state">
+          <h2>Загрузка результатов...</h2>
+          <p>Данные загружаются из встроенного статического файла.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

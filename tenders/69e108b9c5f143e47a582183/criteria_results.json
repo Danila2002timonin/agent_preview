@@ -1,0 +1,40 @@
+{
+    "errors": [],
+    "tender_id": "69e108b9c5f143e47a582183",
+    "session_id": "72954779-bad5-46cf-9af7-92a03055c6fd",
+    "criteria_results": [
+      {
+        "name": "Название тендера",
+        "match": null,
+        "answer": "Поставка Средство дезинфицирующее на 2027 г.",
+        "status": null,
+        "condition": null,
+        "confidence": null,
+        "explanation": null,
+        "source_docs": [],
+        "source_sections": []
+      },
+      {
+        "name": "НМЦК",
+        "match": null,
+        "answer": "132 467 850 руб.",
+        "status": null,
+        "condition": null,
+        "confidence": null,
+        "explanation": null,
+        "source_docs": [],
+        "source_sections": []
+      },
+      {
+        "name": "Кол-во позиций",
+        "match": null,
+        "answer": "66",
+        "status": null,
+        "condition": null,
+        "confidence": null,
+        "explanation": null,
+        "source_docs": [],
+        "source_sections": []
+      }
+    ]
+  }

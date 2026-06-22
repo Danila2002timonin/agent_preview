@@ -1,0 +1,44 @@
+{
+    "errors": [],
+    "tender_id": "6925b912c5f143e47abb9270",
+    "session_id": "1befdc8d-2ba6-4827-8ecf-ff2125976be6",
+    "criteria_results": [
+      {
+        "name": "Название тендера",
+        "match": null,
+        "answer": "Поставка дезинфицирующих средств",
+        "status": null,
+        "condition": null,
+        "confidence": null,
+        "explanation": null,
+        "source_docs": [],
+        "source_sections": []
+      },
+      {
+        "name": "НМЦК",
+        "match": null,
+        "answer": "4 000 000,00 руб.",
+        "status": null,
+        "condition": null,
+        "confidence": null,
+        "explanation": null,
+        "source_docs": [
+          "doc_003"
+        ],
+        "source_sections": [
+          "3"
+        ]
+      },
+      {
+        "name": "Кол-во позиций",
+        "match": null,
+        "answer": "30",
+        "status": null,
+        "condition": null,
+        "confidence": null,
+        "explanation": null,
+        "source_docs": [],
+        "source_sections": []
+      }
+    ]
+  }
